@@ -1,0 +1,2 @@
+timestamp,request_url,analysis_id,status,malicious,suspicious,harmless,undetected
+2025-10-31T15:06:51.752Z,"https://instagram.com",u-21c665ceae1908a15e43da77af9b9607425e23d9d85ca7d64b0d38ce716cefda-1761921922,completed,0,0,72,26

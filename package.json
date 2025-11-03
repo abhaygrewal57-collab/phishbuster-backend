@@ -1,0 +1,18 @@
+{
+  "name": "phishbuster-backend",
+  "version": "1.0.0",
+  "description": "PhishBuster backend (VirusTotal integration)",
+  "main": "server.cjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2"
+  }
+}
